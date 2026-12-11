@@ -112,6 +112,9 @@ code for ss 4:
 ```
 ## OUTPUT:
 <img width="991" height="857" alt="image" src="https://github.com/user-attachments/assets/916b062a-6ae3-4704-a7bd-e3306a3922cc" />
+<img width="651" height="857" alt="image" src="https://github.com/user-attachments/assets/f57d1aa5-3326-48a9-8ef3-aa504560bb11" />
+<img width="605" height="860" alt="image" src="https://github.com/user-attachments/assets/0ced5d63-d037-4d55-ac93-5e76b4ef4207" />
+<img width="547" height="840" alt="image" src="https://github.com/user-attachments/assets/8f952165-0932-4fb3-b042-86d232b0a9ad" />
 
 
 ## RESULT:

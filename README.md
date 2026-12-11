@@ -111,6 +111,7 @@ code for ss 4:
 </div> 
 ```
 ## OUTPUT:
+<img width="991" height="857" alt="image" src="https://github.com/user-attachments/assets/916b062a-6ae3-4704-a7bd-e3306a3922cc" />
 
 
 ## RESULT:
